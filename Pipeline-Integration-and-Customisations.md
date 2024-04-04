@@ -7,7 +7,7 @@ MiEx supports a couple of environment variables which can be used to adjust wher
 | `MIEX_HOME_DIR` | `./` | The folder in which to start the export file dialog.
 | `MIEX_RESOURCEPACK_DIR` | `./resources` | The folder in which all of the resource packs that MiEx can use are located.
 | `MIEX_RESOURCEPACK_USD_PREFIX` | Absolute path of `./resources` | The prefix given to the texture paths specified in USD. It's meant to be the USD equivalent of `MIEX_RESOURCEPACK_DIR`
-| `MIEX_USDCAT_DIR` | `./usdcat` | The folder in which to look for the `usdcat.exe` command-line tool, used by MiEx to be able to export out into USD Crate files rather than USD ASCII files.
+| `MIEX_USDCAT_EXE` | `./usdcat/usdcat.exe` | The path of the usdcat command-line tool, used by MiEx to be able to export out into USD Crate files rather than USD ASCII files.
 
 # Command-line arguments
 When launching MiEx, you can specify a few command-line arguments.
@@ -16,7 +16,7 @@ When launching MiEx, you can specify a few command-line arguments.
 | `-homeDir <path>` | `%MIEX_HOME_DIR%` | The folder in which to start the export file dialog.
 | `-rpDir <path>` | `%MIEX_RESOURCEPACK_DIR%` | The folder in which all of the resource packs that MiEx can use are located.
 | `-rpUSDPrefix <string>` | `%MIEX_RESOURCEPACK_USD_PREFIX%` | The prefix given to the texture paths specified in USD. It's meant to be the USD equivalent of `MIEX_RESOURCEPACK_DIR`
-| `-usdcatDir <path>` | `%MIEX_USDCAT_DIR%` | The folder in which to look for the `usdcat.exe` command-line tool, used by MiEx to be able to export out into USD Crate files rather than USD ASCII files.
+| `-usdcatExe <path>` | `%MIEX_USDCAT_EXE%` | The path of the usdcat command-line tool, used by MiEx to be able to export out into USD Crate files rather than USD ASCII files.
 | `-resourcePack <string>` |   | The name of a resource pack in `%MIEX_RESOURCEPACK_DIR%` that should be loaded by default. This argument can be specified multiple times to have multiple resource packs loaded by default. The first resource pack specified will then be the highest priority.
 | `-world <string>` |   | The name of the world to automatically load. It should either be an absolute or relative path to the world folder or the name of the world folder in the user's Minecraft saves folder.
 | `-output <path>` |   | The path of the USD file where MiEx should export the world to. If this argument is specified, MiEx will not show a file dialog on export, but rather immediately start exporting.
