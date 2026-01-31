@@ -1,1 +1,3 @@
-Welcome to the MiEx wiki!
+MiEx is a modern Minecraft and Hytale world exporter, allowing you to import in those worlds into your animation software for animations and renders. It's main focus is on being as customisable and powerful as possible. It has many features and may seem complicated at first, but hopefully this wiki will make sense of it all!
+
+It is recommended to first read the [Overview and Concepts](https://github.com/BramStoutProductions/MiEx/wiki/01.-Overview-and-Concepts) page, which outlines how MiEx works on a fundamental level. This should help everything make more sense. After that, have a look at the [Getting Started](https://github.com/BramStoutProductions/MiEx/wiki/02.-Getting-Started) page for a quick overview of installing MiEx and exporting out your first world!
